@@ -1,24 +1,32 @@
 <div align="center">
-
-my bakas
-
   
-  **‹‎[<img src="https://files.catbox.moe/0oxygo.png" alt="bumm" width="50"/>](https://github.com/reynanns) [<img src="https://files.catbox.moe/csb6t3.png" alt="bumm" width="50"/>](https://github.com/REVERISTCALICO) [<img src="https://files.catbox.moe/clsdut.png" alt="bumm" width="60"/>](https://github.com/purefatal)𝟹**
-
+<img src="https://files.catbox.moe/uc9qle.webp" alt="bumm" width="500"/>
   
- </div>
-
- <div align="center">
-   
-**[rep](https://repris.org/constrz)‎ ‎<img src="https://files.catbox.moe/mrh3q5.png" alt="bumm" width="40"/> ‎ [ata](https://constrz.atabook.org/)** 
-
-**[pt car accident](https://www.detectiveboard.io/public-board/3748e0b5-849d-402c-84ee-a8a89d18c773)**
-
-
-my doomed polycule + ft random kid
-
-**‹[june](https://github.com/reiningcloud)ㅤ [meii](https://github.com/DearMeii)ㅤ [whit](https://github.com/DirectorWifies)ㅤ [rae]()ㅤ [fayne](https://github.com/duxlucens)𝟹** + **[xy](https://github.com/Navistel)**
-
-<div align="center">
-  
+<p align="center">
+<a href="https://repris.org/constrz"><img src="https://img.shields.io/badge/info-rgba(0,0,0,0)?style=flat-square&labelColor=rgba(0,0,0,0)&color=rgba(0,0,0,0)"/></a>&nbsp;<a href="https://constrz.atabook.org/"><img src="https://img.shields.io/badge/新book-rgba(0,0,0,0)?style=flat-square&labelColor=rgba(0,0,0,0)&color=rgba(0,0,0,0)"/></a>&nbsp;<a href="https://www.detectiveboard.io/public-board/3748e0b5-849d-402c-84ee-a8a89d18c773"><img src="https://img.shields.io/badge/pt car accident-rgba(0,0,0,0)?style=flat-square&labelColor=rgba(0,0,0,0)&color=rgba(0,0,0,0)"/></a>
 </p>
+  
+<details>
+<summary>⸜(｡˃ ᵕ ˂ )⸝@</summary>
+
+<p align="center">
+</p>
+
+<!-- FIRST LAYER -->
+<p align="center">
+<a href="https://github.com/reynanns"><img src="https://img.shields.io/badge/reynanns-rgba(0,0,0,0)?style=flat-square&labelColor=rgba(0,0,0,0)&color=rgba(0,0,0,0)"/></a>&nbsp;<a href="https://github.com/REVERISTCALICO"><img src="https://img.shields.io/badge/REVERISTCALICO-rgba(0,0,0,0)?style=flat-square&labelColor=rgba(0,0,0,0)&color=rgba(0,0,0,0)"/></a>&nbsp;<a href="https://github.com/purefatal"><img src="https://img.shields.io/badge/purefatal-rgba(0,0,0,0)?style=flat-square&labelColor=rgba(0,0,0,0)&color=rgba(0,0,0,0)"/></a>&nbsp;<a href="https://github.com/veIvettee"><img src="https://img.shields.io/badge/veIvettee-rgba(0,0,0,0)?style=flat-square&labelColor=rgba(0,0,0,0)&color=rgba(0,0,0,0)"/></a>
+</p>
+
+<!-- SECOND LAYER -->
+<p align="center">
+<a href="https://github.com/reiningcloud"><img src="https://img.shields.io/badge/reiningcloud-rgba(0,0,0,0)?style=flat-square&labelColor=rgba(0,0,0,0)&color=rgba(0,0,0,0)"/></a>&nbsp;<a href="https://github.com/DearMeii"><img src="https://img.shields.io/badge/DearMeii-rgba(0,0,0,0)?style=flat-square&labelColor=rgba(0,0,0,0)&color=rgba(0,0,0,0)"/></a>&nbsp;<a href="https://github.com/reffaella"><img src="https://img.shields.io/badge/reffaella-rgba(0,0,0,0)?style=flat-square&labelColor=rgba(0,0,0,0)&color=rgba(0,0,0,0)"/></a>&nbsp;<a href="https://github.com/directorwifies"><img src="https://img.shields.io/badge/directorwifies-rgba(0,0,0,0)?style=flat-square&labelColor=rgba(0,0,0,0)&color=rgba(0,0,0,0)"/></a>&nbsp;<a href="https://github.com/THEFA1THFUL"><img src="https://img.shields.io/badge/THEFA1THFUL-rgba(0,0,0,0)?style=flat-square&labelColor=rgba(0,0,0,0)&color=rgba(0,0,0,0)"/></a>&nbsp;<a href="https://github.com/navistel"><img src="https://img.shields.io/badge/navistel-rgba(0,0,0,0)?style=flat-square&labelColor=rgba(0,0,0,0)&color=rgba(0,0,0,0)"/></a>
+</p>
+
+<!-- THIRD LAYER -->
+<p align="center">
+<a href="https://github.com/Arg3nti"><img src="https://img.shields.io/badge/Arg3nti-rgba(0,0,0,0)?style=flat-square&labelColor=rgba(0,0,0,0)&color=rgba(0,0,0,0)"/></a>&nbsp;<a href="https://github.com/moonloverr"><img src="https://img.shields.io/badge/moonloverr-rgba(0,0,0,0)?style=flat-square&labelColor=rgba(0,0,0,0)&color=rgba(0,0,0,0)"/></a>&nbsp;<a href="https://github.com/fleurdoIl"><img src="https://img.shields.io/badge/fleurdoIl-rgba(0,0,0,0)?style=flat-square&labelColor=rgba(0,0,0,0)&color=rgba(0,0,0,0)"/></a>&nbsp;<a href="https://github.com/tochacco"><img src="https://img.shields.io/badge/tochacco-rgba(0,0,0,0)?style=flat-square&labelColor=rgba(0,0,0,0)&color=rgba(0,0,0,0)"/></a>&nbsp;<a href="https://github.com/delusionalofdawn"><img src="https://img.shields.io/badge/delusionalofdawn-rgba(0,0,0,0)?style=flat-square&labelColor=rgba(0,0,0,0)&color=rgba(0,0,0,0)"/></a>&nbsp;<a href="https://github.com/eIeventh"><img src="https://img.shields.io/badge/eIeventh-rgba(0,0,0,0)?style=flat-square&labelColor=rgba(0,0,0,0)&color=rgba(0,0,0,0)"/></a>&nbsp;<a href="https://github.com/branzie"><img src="https://img.shields.io/badge/branzie-rgba(0,0,0,0)?style=flat-square&labelColor=rgba(0,0,0,0)&color=rgba(0,0,0,0)"/></a>&nbsp;<a href="https://github.com/porphyroroyal"><img src="https://img.shields.io/badge/porphyroroyal-rgba(0,0,0,0)?style=flat-square&labelColor=rgba(0,0,0,0)&color=rgba(0,0,0,0)"/></a>&nbsp;<a href="https://github.com/flowercr0wn"><img src="https://img.shields.io/badge/flowercr0wn-rgba(0,0,0,0)?style=flat-square&labelColor=rgba(0,0,0,0)&color=rgba(0,0,0,0)"/></a>&nbsp;<a href="https://github.com/kathericel"><img src="https://img.shields.io/badge/kathericel-rgba(0,0,0,0)?style=flat-square&labelColor=rgba(0,0,0,0)&color=rgba(0,0,0,0)"/></a>&nbsp;<a href="https://github.com/needyourbIood"><img src="https://img.shields.io/badge/needyourbIood-rgba(0,0,0,0)?style=flat-square&labelColor=rgba(0,0,0,0)&color=rgba(0,0,0,0)"/></a>&nbsp;<a href=""><img src="https://img.shields.io/badge/rox-rgba(0,0,0,0)?style=flat-square&labelColor=rgba(0,0,0,0)&color=rgba(0,0,0,0)"/></a>&nbsp;<a href="https://github.com/undeadlost"><img src="https://img.shields.io/badge/undeadlost-rgba(0,0,0,0)?style=flat-square&labelColor=rgba(0,0,0,0)&color=rgba(0,0,0,0)"/></a>&nbsp;<a href="https://github.com/HACHlWARE"><img src="https://img.shields.io/badge/HACHlWARE-rgba(0,0,0,0)?style=flat-square&labelColor=rgba(0,0,0,0)&color=rgba(0,0,0,0)"/></a>&nbsp;<a href="https://github.com/sodangum"><img src="https://img.shields.io/badge/sodangum-rgba(0,0,0,0)?style=flat-square&labelColor=rgba(0,0,0,0)&color=rgba(0,0,0,0)"/></a>&nbsp;<a href="https://github.com/gummysharks"><img src="https://img.shields.io/badge/gummysharks-rgba(0,0,0,0)?style=flat-square&labelColor=rgba(0,0,0,0)&color=rgba(0,0,0,0)"/></a>&nbsp;<a href="https://github.com/B1-SP1Der"><img src="https://img.shields.io/badge/B1--SP1Der-rgba(0,0,0,0)?style=flat-square&labelColor=rgba(0,0,0,0)&color=rgba(0,0,0,0)"/></a>&nbsp;<a href="https://github.com/njqh"><img src="https://img.shields.io/badge/njqh-rgba(0,0,0,0)?style=flat-square&labelColor=rgba(0,0,0,0)&color=rgba(0,0,0,0)"/></a>&nbsp;<a href="https://github.com/5uguru"><img src="https://img.shields.io/badge/5uguru-rgba(0,0,0,0)?style=flat-square&labelColor=rgba(0,0,0,0)&color=rgba(0,0,0,0)"/></a>&nbsp;<a href="https://github.com/bluevxmpire"><img src="https://img.shields.io/badge/bluevxmpire-rgba(0,0,0,0)?style=flat-square&labelColor=rgba(0,0,0,0)&color=rgba(0,0,0,0)"/></a>&nbsp;<a href="https://github.com/dttore"><img src="https://img.shields.io/badge/dttore-rgba(0,0,0,0)?style=flat-square&labelColor=rgba(0,0,0,0)&color=rgba(0,0,0,0)"/></a>&nbsp;<a href="https://github.com/theholy0ne"><img src="https://img.shields.io/badge/theholy0ne-rgba(0,0,0,0)?style=flat-square&labelColor=rgba(0,0,0,0)&color=rgba(0,0,0,0)"/></a>&nbsp;<a href="https://github.com/zerohanachu"><img src="https://img.shields.io/badge/zerohanachu-rgba(0,0,0,0)?style=flat-square&labelColor=rgba(0,0,0,0)&color=rgba(0,0,0,0)"/></a>&nbsp;<a href="https://github.com/fartgod"><img src="https://img.shields.io/badge/fartgod-rgba(0,0,0,0)?style=flat-square&labelColor=rgba(0,0,0,0)&color=rgba(0,0,0,0)"/></a>&nbsp;<a href="https://github.com/tszaelria"><img src="https://img.shields.io/badge/tszaelria-rgba(0,0,0,0)?style=flat-square&labelColor=rgba(0,0,0,0)&color=rgba(0,0,0,0)"/></a>&nbsp;<a href="https://github.com/M0uth"><img src="https://img.shields.io/badge/M0uth-rgba(0,0,0,0)?style=flat-square&labelColor=rgba(0,0,0,0)&color=rgba(0,0,0,0)"/></a>&nbsp;<a href="https://github.com/wolfcutiee"><img src="https://img.shields.io/badge/wolfcutiee-rgba(0,0,0,0)?style=flat-square&labelColor=rgba(0,0,0,0)&color=rgba(0,0,0,0)"/></a>&nbsp;<a href="https://github.com/3uphoriclove"><img src="https://img.shields.io/badge/3uphoriclove-rgba(0,0,0,0)?style=flat-square&labelColor=rgba(0,0,0,0)&color=rgba(0,0,0,0)"/></a>
+  ++
+</p>
+(｡· ⩊ ·｡) ♡...
+</details>
+</div>
